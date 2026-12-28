@@ -3625,30 +3625,19 @@
   region: Low Countries
   regionQid: Q476033
   project: TransLatin
-  status: DOCX, TEI (basic)
-  licenceNotes: null
+  status: PDF
+  licenceNotes: The text from the ÖNB scan is in the public domain, CC0 1.0 possible. (The critical edition by Hans-Dieter Hoffmann from 2010 cannot be used before 2035 because the permission by the publisher is pending.)
   source:
-    title: TransLatin
-    editor: Jan Bloemendal
-    url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Gnapheus-Morosophus.docx
-    type: DOCX
-    note: Commit ce637908e9700ffac95380b1a90188db95dd2f36
+    title: Österreichische Nationalbibliothek (ÖNB)
+    url: https://viewer.onb.ac.at/107C64DB/
+    type: PDF
+    availability:
+      licence: No Copyright - Non-Commercial Use Only
+      licenceUrl: https://rightsstatements.org/vocab/NoC-NC/1.0/
     source:
-      title: "Morosophus. Ein törichter Weiser. Von der wahren und der scheinbaren Weisheit. Lateinisch und deutsch. Ed. by Hans-Dieter Hoffmann. Frankfurt (Main): Peter Lang 2010."
-      editor: Hans-Dieter Hoffmann
-      year: "2010"
-      type: critical edition
-      source:
-        title: Österreichische Nationalbibliothek (ÖNB)
-        url: https://viewer.onb.ac.at/107C64DB/
-        type: PDF
-        availability:
-          licence: No Copyright - Non-Commercial Use Only
-          licenceUrl: https://rightsstatements.org/vocab/NoC-NC/1.0/
-        source:
-          title: "Gnapheus, Guilielmus: Morosophus. De vera ac personata sapientia. Comoedia non minus festiva, quam pia. Morosophi titulo inscripta. [Gdańsk: Franz Rhode] 1541."
-          year: "1541"
-          type: print
+      title: "Gnapheus, Guilielmus: Morosophus. De vera ac personata sapientia. Comoedia non minus festiva, quam pia. Morosophi titulo inscripta. [Gdańsk: Franz Rhode] 1541."
+      year: "1541"
+      type: print
   complete: true
   _includeInOverview: true
   _includeDocx: false
