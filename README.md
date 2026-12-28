@@ -67,6 +67,9 @@ number of texts: ca. 100
 status: work in progress  
 website: [TransLatin](https://translatin.nl/)
 
+### Collaborations
+NeoLatDraCor is partly derived from existing text collections. Apart from the projects listed above, we would also like to thank the [Census Nederlands Toneel (Ceneton)](http://www.let.leidenuniv.nl/Dutch/Ceneton/#cntbibli) project for its support of NeoLatDraCor.
+
 ## Overview of Neo-Latin Dramas
 
 This is an overview of Neo-Latin dramas that may be incorporated into
