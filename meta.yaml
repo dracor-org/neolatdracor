@@ -3590,8 +3590,9 @@
   source:
     title: TransLatin
     editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Gnapheus-Acolastus.docx
+    url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Gnapheus-Acolastus.docx
     type: DOCX
+    note: Commit ce637908e9700ffac95380b1a90188db95dd2f36
     source:
       title: Digitale Bibliotheek voor de Nederlandse Letteren (DBNL)
       url: https://www.dbnl.org/tekst/gnap001pmin01_01/gnap001pmin01_01_0005.php
@@ -3600,7 +3601,8 @@
         status: free
       source:
         title: "Gnapheus, Guilielmus: Acolastus. Latijnse tekst met Nederlandse vertaling. Ed. by P. Minderaa. Zwolle: Tjeenk Willink 1956."
-        type: print
+        year: "1956"
+        type: critical edition
   complete: true
   _includeInOverview: true
   _includeDocx: false
