@@ -3645,40 +3645,31 @@
   _includeDocx: false
 - id: neolat000067
   name: gretser-comoedia-de-vita-nicolai-unterwaldii
-  title: Comoedia de vita Nicolai Unterwaldii Eremitae Helvetii
+  title: Comoedia de vita Nicolai Unterwaldii eremitae Helvetii
   qid: null
   authors:
     - forename: Iacobus
       surname: Gretser
       qid: Q97263
       gnd: "118542087"
-  yearPrinted: INFORMATION NEEDED
-  yearWritten: null
+  yearPrinted: null
+  yearWritten: "1586"
   premiered: null
   form: verse
   genre: comedy
   genreQid: Q40831
   region: Holy Roman Empire
   regionQid: Q12548
-  project: TransLatin
-  status: DOCX, TEI (basic)
-  licenceNotes: null
+  project: null
+  status: print
+  licenceNotes: In the public domain, CC0 1.0 possible. (The TransLatin version from Humanistica Helvetica is incomplete.)
   source:
-    title: TransLatin
-    editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Gretser-Underwaldius.docx
-    type: DOCX
-    source:
-      title: INFORMATION NEEDED
-      editor: E. Scherer
-      year: "1928"
-      type: critical edition
-      source:
-        title: INFORMATION NEEDED
-        url: https://humanistica-helvetica.unifr.ch/fr/works/136
-        type: print
-  complete: false
-  _includeInOverview: false
+    title: "Emmanuel Scherer (ed.): Das Bruder-Klausen-Spiel des P. Jakob Gretser S. J. vom Jahre 1586. Basel, Freiburg: Hess 1928 (Schriften der Gesellschaft für Innerschweizerische Theaterkultur 1)."
+    editor: Emmanuel Scherer
+    year: "1928"
+    type: critical edition
+  complete: true
+  _includeInOverview: true
   _includeDocx: false
 - id: neolat000068
   name: gretser-timon
@@ -3717,8 +3708,8 @@
   _includeDocx: false
 - id: neolat000069
   name: grimoaldus-christus-redivivus
-  title: Christus. Redivivus
-  subtitle: Comoedia Tragica, Sacra et nova
+  title: Christus redivivus
+  subtitle: Comoedia tragica, sacra et nova
   qid: null
   authors:
     - forename: Nicolaus
@@ -3727,7 +3718,7 @@
       gnd: "118718886"
   yearPrinted: "1543"
   yearWritten: null
-  premiered: "1540"
+  premiered: null
   form: verse
   genre: tragicomedy
   genreQid: Q192881
@@ -3739,20 +3730,29 @@
   source:
     title: TransLatin
     editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Grimald-Christus.docx
+    url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Grimald-Christus.docx
     type: DOCX
+    note: Commit 
+    availability:
+      status: free
     source:
-      title: "Christus. Rediuiuus Comoedia Tragica, Sacra & noua. Autore Nicolao
-        Grimoaldo. Augsburg: Philippus Ulhardus [1543]."
-      year: "1543"
-      url: http://daten.digitale-sammlungen.de/0001/bsb00015084/images/index.html?id=00015084&groesser=&fip=qrsfsdrqrsxdsydeayaqrsyztsxdsydewqqrs&no=118&seite=1
-      type: print
-  complete: true
+      title: Münchener DigitalisierungsZentrum (MDZ)
+      url: http://daten.digitale-sammlungen.de/0001/bsb00015084/images/index.html
+      type: PDF
+      availability:
+        licence: PDM 1.0
+        licenceUrl: https://creativecommons.org/publicdomain/mark/1.0/ 
+      source:
+        title: "Grimoaldus, Nicolaus: Christus. Redivivus Comoedia Tragica, Sacra & noua. Augsburg: Philippus Ulhardus [1543]."
+        year: "1543"
+        type: print
+  complete: false
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000077
   name: holonius-catharina
   title: Catharina
+  subtitle: Tragoedia de fortissimo S. Catharinae Virginis, Doctoris & Martyris certamine
   qid: null
   authors:
     - forename: Gregorius
@@ -3776,16 +3776,25 @@
   source:
     title: TransLatin
     editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Holonius-Catharina.docx
+    url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Holonius-Catharina.docx
     type: DOCX
+    note: Commit
+    availability:
+      status: free
     source:
-      title: "Gregorii Holonii Leodiensis Catharina, Tragoedia de fortissimo .S.
-        Catharinae Virginis, Doctoris & Martyris certamine. Antwerpen: Ioannes
-        Bellerus 1556."
-      year: "1556"
-      url: https://www.digitale-sammlungen.de/view/bsb00016452?page=%2C1
-      type: print
-  complete: true
+      title: Münchener DigitalisierungsZentrum (MDZ)
+      url: https://www.digitale-sammlungen.de/view/bsb00016452
+      type: PDF
+      availability:
+        licence: PDM 1.0
+        licenceUrl: https://creativecommons.org/publicdomain/mark/1.0/ 
+      source:
+        title: "Holonius, Gregorius: Catharina, Tragoedia de fortissimo .S.
+          Catharinae Virginis, Doctoris & Martyris certamine. Antwerp: Ioannes
+          Bellerus 1556."
+        year: "1556"      
+        type: print
+  complete: false
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000079
@@ -3811,16 +3820,25 @@
   source:
     title: TransLatin
     editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Holonius-Laurentias.docx
+    url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Holonius-Laurentias.docx
     type: DOCX
+    note: Commit
+    availability:
+      status: free
     source:
-      title: "Gregorii Holonii Leodiensis Laurentias. Tragoedia de Martyrio
-        constantissimi Leuitae D. Laurentii, Romae sub Decio passi. Antwerpen:
-        Ioannes Bellerum 1556."
-      year: "1556"
-      url: https://www.digitale-sammlungen.de/de/view/bsb00016451?page=,1
-      type: print
-  complete: true
+      title: Münchener DigitalisierungsZentrum (MDZ)
+      url: https://www.digitale-sammlungen.de/de/view/bsb00016451
+      type: PDF
+      availability:
+        licence: PDM 1.0
+        licenceUrl: https://creativecommons.org/publicdomain/mark/1.0/ 
+      source:
+        title: "Holonius, Gregorius: Laurentias. Tragoedia de Martyrio
+          constantissimi Leuitae D. Laurentii, Romae sub Decio passi. Antwerp:
+          Ioannes Bellerum 1556."
+        year: "1556"
+        type: print
+  complete: false
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000080
@@ -3847,15 +3865,23 @@
   source:
     title: TransLatin
     editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Honerdus-Thamara.docx
+    url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Honerdus-Thamara.docx
     type: DOCX
+    note: Commit
+    availability:
+      status: free
     source:
-      title: "Rochi Honerdi. I. C. Et supremi in Hollandia consistori senatoris
-        Thamara Tragoedia. Leiden: Ioannes Patius [1611]."
-      year: "1611"
+      title: Google Books
       url: https://books.google.com/books?id=eXQ603cHK6MC
-      type: print
-  complete: true
+      type: PDF
+      availability:
+        status: free
+        note: In the public domain.
+      source:
+        title: "Honerdus, Rochus: Thamara Tragoedia. Leiden: Ioannes Patius [1611]."
+        year: "1611"        
+        type: print
+  complete: false
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000081
