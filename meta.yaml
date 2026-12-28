@@ -3690,33 +3690,30 @@
       surname: Gretser
       qid: Q97263
       gnd: "118542087"
-  yearPrinted: INFORMATION NEEDED
-  yearWritten: null
+  yearPrinted: null
+  yearWritten: "1584"
   premiered: null
   form: verse
   genre: comedy
   genreQid: Q40831
-  region: INFORMATION NEEDED
-  regionQid: null
-  project: TransLatin
-  status: DOCX, TEI (basic)
-  licenceNotes: null
+  region: Holy Roman Empire
+  regionQid: Q12548
+  project: null
+  status: PDF
+  licenceNotes: In the public domain, CC0 1.0 possible. (The TransLatin version from Humanistica Helvetica is incomplete.)
   source:
-    title: TransLatin
-    editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Gretser-Timon.docx
-    type: DOCX
+    title: Open Access LMU
+    url: https://doi.org/10.5282/ubm/epub.4760
+    type: PDF
+    availability:
+      status: free
     source:
-      title: INFORMATION NEEDED
-      editor: David Amherdt
-      year: INFORMATION NEEDED
+      title: "Jakob Gretser: Timon. Comoedia imitata (1584). Erstausgabe von Gretsers Timon-Drama mit Übersetzung und einer Erörterung von dessen Stellung zu Shakespeares Timon of Athens. Ed. by Sonja Fielitz. Munich: Fink 1994 (Texte und Untersuchungen zur englischen Philologie 18)."
+      editor: Sonja Fielitz
+      year: "1994"
       type: critical edition
-      source:
-        title: INFORMATION NEEDED
-        url: https://humanistica-helvetica.unifr.ch/fr/works/129
-        type: print
-  complete: false
-  _includeInOverview: false
+  complete: true
+  _includeInOverview: true
   _includeDocx: false
 - id: neolat000069
   name: grimoaldus-christus-redivivus
