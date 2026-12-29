@@ -3952,16 +3952,25 @@
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Ischyrius-Homulus.docx
     type: DOCX
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e
+    availability:
+      status: free
     source:
-      title: "Homulus Petri Diesthemii, Comoedia in primis lepida & pia, in rem
-        Christiani hominis adprime faciens, Anuerpie quondam in publico
-        ciuitatum Brabanticarum conuentu uulgariter acta, palmamque adepta.
-        Homulus haec inscribitur comoedia, quod in ea hominis Christiani vita, &
-        cuiuslibet voluptatis carnalis fugacitas graphice depingitur. Köln:
-        Iaspar Gennepaeus 1537"
-      year: "1537"
-      url: https://reader.digitale-sammlungen.de/resolve/display/bsb11377619.html
-      type: print
+      title: Münchener DigitalisierungsZentrum (MDZ)
+      url: https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11377619-6
+      type: PDF
+      availability:
+        licence: No Copyright - Non-Commercial Use Only
+        licenceUrl: https://rightsstatements.org/page/NoC-NC/1.0/
+      source:
+        title: "Homulus Petri Diesthemii, Comoedia in primis lepida & pia, in rem
+          Christiani hominis adprime faciens, Anverpie quondam in publico
+          civitatum Brabanticarum conventu vulgariter acta, palmamque adepta.
+          Homulus haec inscribitur comoedia, quod in ea hominis Christiani vita, &
+          cuiuslibet voluptatis carnalis fugacitas graphice depingitur. Cologne:
+          Iaspar Gennepaeus 1537."
+        year: "1537"
+        type: print
   complete: true
   _includeInOverview: true
   _includeDocx: true
