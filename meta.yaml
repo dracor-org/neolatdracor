@@ -3989,31 +3989,21 @@
   form: prose
   genre: comedy
   genreQid: Q40831
-  region: INFORMATION NEEDED
-  regionQid: null
+  region: Holy Roman Empire
+  regionQid: Q12548
   project: TransLatin
   status: DOCX, TEI (basic)
-  licenceNotes: null
+  licenceNotes: Public domain, permission granted by TransLatin chief, CC0 1.0 possible
   source:
     title: TransLatin
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Kerckmeister-Codrus.docx
     type: DOCX
-    source:
-      title: INFORMATION NEEDED
-      editor: INFORMATION NEEDED
-      year: INFORMATION NEEDED
-      copyright: INFORMATION NEEDED
-      type: critical edition
-      source:
-        title: INFORMATION NEEDED
-        editor: INFORMATION NEEDED
-        year: INFORMATION NEEDED
-        copyright: INFORMATION NEEDED
-        url: INFORMATION NEEDED
-        type: print
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e; source edition unknown
+    availability:
+      status: free
   complete: false
-  _includeInOverview: false
+  _includeInOverview: true
   _includeDocx: false
 - id: neolat000088
   name: knuyt-de-slyterhoven-scornetta
@@ -4043,7 +4033,7 @@
     note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e, check
     source:
       title: archive.org
-      url: https://archive.org/details/zeitschriftfrve07beckgoog/page/233/mode/1up?view=theater
+      url: https://archive.org/details/zeitschriftfrve07beckgoog/page/233/
       type: PDF
       availability:
         status: free
@@ -4074,6 +4064,7 @@
 - id: neolat000090
   name: laurimanus-exodus
   title: Exodus sive Transitus maris rubri
+  subtitle: Comoedia tragica
   qid: null
   authors:
     - forename: Cornelius
@@ -4086,28 +4077,37 @@
   form: verse
   genre: tragicomedy
   genreQid: Q192881
-  region: INFORMATION NEEDED
-  regionQid: null
+  region: Holy Roman Empire
+  regionQid: Q12548
   project: TransLatin
   status: DOCX, TEI (basic)
-  licenceNotes: null
+  licenceNotes: Public domain, permission granted by TransLatin chief, CC0 1.0 possible
   source:
     title: TransLatin
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Laurimanus-Exodus.docx
     type: DOCX
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e
+    availability:
+      status: free
     source:
-      title: INFORMATION NEEDED
-      year: INFORMATION NEEDED
+      title: Google Books
       url: https://books.google.com/books?id=Kp76rQEACAAJ
-      type: print
-  complete: false
-  _includeInOverview: false
-  _includeDocx: false
+      type: PDF
+      availability:
+        status: free
+        note: In the public domain.
+      source:
+        title: "Laurimanus, Cornelius: Exodus, sive Transitus maris rubri. Comoedia tragica. Leuven: Antonius Bergagne, Hieronymus van Effen [1562]."
+        year: "1562"    
+        type: print
+  complete: true
+  _includeInOverview: true
+  _includeDocx: true
 - id: neolat000091
   name: laurimanus-miles-christianus
   title: Miles christianus
-  subtitle: comoedia sacra
+  subtitle: Comoedia sacra
   qid: null
   authors:
     - forename: Cornelius
@@ -4120,24 +4120,34 @@
   form: verse
   genre: comedy
   genreQid: Q40831
-  region: INFORMATION NEEDED
-  regionQid: null
+  region: Holy Roman Empire
+  regionQid: Q12548
   project: TransLatin
   status: DOCX, TEI (basic)
-  licenceNotes: null
+  licenceNotes: Public domain, permission granted by TransLatin chief, CC0 1.0 possible
   source:
     title: TransLatin
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Laurimanus-Miles.docx
     type: DOCX
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e
+    availability:
+      status: free
     source:
-      title: INFORMATION NEEDED
-      year: INFORMATION NEEDED
-      url: INFORMATION NEEDED
-      type: print
-  complete: false
-  _includeInOverview: false
-  _includeDocx: false
+      title: Google Books
+      url: https://books.google.com/books?id=oUl_UvOEf10C
+      type: PDF
+      note: The TransLatin metadata table gives the Google Books scan of another Laurimanus play as the source (see the “Bibliography of Neo-Latin Drama and Neo-Latin Drama on the Web” (Bloemendal, Buning) for the correct information). 
+      availability:
+        status: free
+        note: In the public domain.
+      source:
+        title: "Laurimanus, Cornelius: Miles Christianus. Comoedia sacra. Antwerp: Gulielmus Silvius 1565."
+        year: "1565"
+        type: print
+  complete: true
+  _includeInOverview: true
+  _includeDocx: true
 - id: neolat000002
   name: locher-iudicium-paridis
   title: Iudicium Paridis
@@ -4173,9 +4183,9 @@
         licenceUrl: https://creativecommons.org/publicdomain/mark/1.0/      
       source:
         title: "Iacobi Philomusi Locher oratoris et poetae praeclari, Iudicium Paridis
-          ludi cuiusdam instar carmine lucule[n]ter descriptum, ac nuper exactiori
-          cura a superfluis, & erroribus antea co[m]missis prorsus emendatum.
-          Secutus uero est autor Fulgentii Mythologia[m]. Ed. by Ulrich Rhaetus
+          ludi cuiusdam instar carmine luculenter descriptum, ac nuper exactiori
+          cura a superfluis, & erroribus antea commissis prorsus emendatum.
+          Secutus uero est autor Fulgentii Mythologiam. Ed. by Ulrich Rhaetus
           Faber. [Vienna: Werlen] [1523/1524]."
         editor: Ulrich Rhaetus Faber
         year: 1523/1524
