@@ -3734,21 +3734,22 @@
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Grimald-Christus.docx
     type: DOCX
-    note: Commit 
+    note: Commit 17eb746e9fc8b8e3326bd2c415035c30ddda5add
     availability:
       status: free
     source:
-      title: Münchener DigitalisierungsZentrum (MDZ)
-      url: http://daten.digitale-sammlungen.de/0001/bsb00015084/images/index.html
+      title: Google Books
+      url: https://books.google.com/books?id=wnVodHpysZcC 
       type: PDF
+      note: The TransLatin transcription incorrectly gives the Augsburg 1543 edition (via MDZ) as the source (see the TransLatin metadata and the transcribed text for the correct information).
       availability:
-        licence: PDM 1.0
-        licenceUrl: https://creativecommons.org/publicdomain/mark/1.0/ 
+        status: free
+        note: In the public domain.
       source:
-        title: "Grimoaldus, Nicolaus: Christus. Redivivus Comoedia Tragica, Sacra & noua. Augsburg: Philippus Ulhardus [1543]."
+        title: "Grimoaldus, Nicolaus: Christus. Redivivus, Comoedia Tragica, Sacra & noua. Cologne: Ioannes Gymnicus 1543."
         year: "1543"
         type: print
-  complete: false
+  complete: true
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000077
@@ -3772,15 +3773,12 @@
   project: TransLatin
   status: DOCX, TEI (basic)
   licenceNotes: Public domain, permission granted by TransLatin chief, CC0 1.0 possible
-  transcription:
-    by: Bram Boers
-    supervisor: Jan Bloemendal
   source:
     title: TransLatin
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Holonius-Catharina.docx
     type: DOCX
-    note: Commit
+    note: Commit df29eac7362f5867f62e3f8f59e0a13171804b35
     availability:
       status: free
     source:
@@ -3796,7 +3794,7 @@
           Bellerus 1556."
         year: "1556"      
         type: print
-  complete: false
+  complete: true
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000079
@@ -3824,7 +3822,7 @@
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Holonius-Laurentias.docx
     type: DOCX
-    note: Commit
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e
     availability:
       status: free
     source:
@@ -3840,7 +3838,7 @@
           Ioannes Bellerum 1556."
         year: "1556"
         type: print
-  complete: false
+  complete: true
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000080
@@ -3869,7 +3867,7 @@
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Honerdus-Thamara.docx
     type: DOCX
-    note: Commit
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e
     availability:
       status: free
     source:
@@ -3883,13 +3881,13 @@
         title: "Honerdus, Rochus: Thamara Tragoedia. Leiden: Ioannes Patius [1611]."
         year: "1611"        
         type: print
-  complete: false
+  complete: true
   _includeInOverview: true
   _includeDocx: true
 - id: neolat000081
   name: houthem-gedeon
   title: Gedeon
-  subtitle: tragico-comoedia
+  subtitle: Tragico-comoedia
   qid: null
   authors:
     - forename: Libertus
@@ -3902,24 +3900,33 @@
   form: verse
   genre: tragicomedy
   genreQid: Q192881
-  region: INFORMATION NEEDED
-  regionQid: null
+  region: Holy Roman Empire
+  regionQid: Q12548
   project: TransLatin
   status: DOCX, TEI (basic)
-  licenceNotes: null
+  licenceNotes: Public domain, permission granted by TransLatin chief, CC0 1.0 possible
   source:
     title: TransLatin
     editor: Jan Bloemendal
-    url: https://github.com/HuygensING/translatin/blob/main/datasource/transcriptions/docx/Houthem-Gedeon.docx
+    url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Houthem-Gedeon.docx
     type: DOCX
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e
+    availability:
+      status: free
     source:
-      title: INFORMATION NEEDED
-      year: INFORMATION NEEDED
+      title: Google Books
       url: https://books.google.com/books?id=YWFPAAAAcAAJ
-      type: print
-  complete: false
-  _includeInOverview: false
-  _includeDocx: false
+      type: PDF
+      availability:
+        status: free
+        note: In the public domain.    
+      source:
+        title: "Houthem, Libertus: Gedeon. Tragico-comoedia sacra in qua tamquam in speculo nitidissimo nostrorum temporum faciem manifestissime reculentem intueri licet. Liège 1575."
+        year: "1575"
+        type: print
+  complete: true
+  _includeInOverview: true
+  _includeDocx: true
 - id: neolat000082
   name: ischyrius-homulus
   title: Homulus
