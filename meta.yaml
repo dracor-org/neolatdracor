@@ -3207,9 +3207,9 @@
       availability:
         status: free
         note: In the public domain.
-      note: Wrong URL in TransLatin metadata file, correct URL added by JJB.
+      note: The TransLatin metadata table gives the wrong URL (compare the scan and transcribed text for the correct information).
       source:
-        title: "Cornelius Crocus: Comoedia sacra, cui titulus Ioseph, ad Christianae iuventutis institutionem iuxta locos inventionis, veteremque; 
+        title: "Crocus, Cornelius: Comoedia sacra, cui titulus Ioseph, ad Christianae iuventutis institutionem iuxta locos inventionis, veteremque; 
           artem, nunc primum & scripta & edita per Cor. Crôcum Amsterodami ludimagistrum. Ex Genesios cap- 39. 40 & 41. 
           Antwerp: Joannes Steelsius 1536."
         year: "1536"
@@ -3921,7 +3921,7 @@
         status: free
         note: In the public domain.    
       source:
-        title: "Houthem, Libertus: Gedeon. Tragico-comoedia sacra in qua tamquam in speculo nitidissimo nostrorum temporum faciem manifestissime reculentem intueri licet. Liège 1575."
+        title: "Houthem, Libertus: Gedeon. Tragico-comoedia sacra in qua tamquam in speculo nitidissimo nostrorum temporum faciem manifestissime reculentem intueri licet. Liège: Gualterus Morberius 1575."
         year: "1575"
         type: print
   complete: true
@@ -4003,7 +4003,7 @@
     availability:
       status: free
   complete: false
-  _includeInOverview: true
+  _includeInOverview: false
   _includeDocx: false
 - id: neolat000088
   name: knuyt-de-slyterhoven-scornetta
@@ -4137,7 +4137,7 @@
       title: Google Books
       url: https://books.google.com/books?id=oUl_UvOEf10C
       type: PDF
-      note: The TransLatin metadata table gives the Google Books scan of another Laurimanus play as the source (see the “Bibliography of Neo-Latin Drama and Neo-Latin Drama on the Web” (Bloemendal, Buning) for the correct information). 
+      note: The TransLatin metadata table gives the Google Books scan of another Laurimanus play as the source (see the transcribed text and the “Bibliography of Neo-Latin Drama and Neo-Latin Drama on the Web” (Bloemendal, Buning) for the correct information). 
       availability:
         status: free
         note: In the public domain.
@@ -4512,21 +4512,21 @@
 - id: neolat000110
   name: malapertius-sedecias
   title: Sedecias
-  subtitle: tragoedia
+  subtitle: Tragoedia
   qid: null
   authors:
     - forename: Carolus
       surname: Malapertius
       qid: Q744091
       gnd: "12876807X"
-  yearPrinted: "1632"
+  yearPrinted: "1634"
   yearWritten: null
   premiered: null
   form: verse
   genre: tragedy
   genreQid: Q80930
-  region: INFORMATION NEEDED
-  regionQid: null
+  region: Spanish Netherlands
+  regionQid: Q622783
   project: TransLatin
   status: DOCX, TEI (basic)
   licenceNotes: Public domain, permission granted by TransLatin chief, CC0 1.0 possible
@@ -4535,13 +4535,24 @@
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Malapertius-Sedecias.docx
     type: DOCX
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e; Interpunctie en hoofdlettergebruik aangepast; j/i beide i; regeltelling van Selectae tragoediae (per bedrijf) aangepast (doorlopend); accenten uit oude drukken niet gebruikt; Deus gemarkeerd in kapitalen, hier cursief; & > et.
+    availability:
+      status: free
     source:
-      title: "Selectae PP. Soc. Ies. Tragoediae (Antwerp: Cnobbarus, 1632)"
+      title: Google Books
       url: https://books.google.com/books?id=1HqjB9FfrcEC
-      type: print
-  complete: false
-  _includeInOverview: false
-  _includeDocx: false
+      type: PDF
+      note: The TransLatin metadata table incorrectly dates the edition provided by Google Books to 1632 instead of 1634 (see the scan and transcribed text for the correct information).
+      availability:
+        status: free
+        note: In the public domain.
+      source:
+        title: "Malapertius, Carolus: Sedecias. Tragoedia. In: Selectae PP. Soc. Iesu Tragoediae. Antwerp: Cnobbarus 1634. pp. 289–326."
+        year: "1634"
+        type: print
+  complete: true
+  _includeInOverview: true
+  _includeDocx: true
 - id: neolat000112
   name: muretus-iulius-caesar
   title: Iulius Caesar
@@ -4576,7 +4587,7 @@
       note: The editions on the website edited by Antonius Harmsen (Leiden University) are
         public domain. See https://www.let.leidenuniv.nl/Dutch/Canonisations.html
     source:
-      title: "Marcus Antonius Muretus: Tragoedia. Iulius Caesar. Rostock: Stephan Möllemann 1591."
+      title: "Muretus, Marcus Antonius: Tragoedia. Iulius Caesar. Rostock: Stephan Möllemann 1591."
       year: "1591"
       type: print
   complete: true
@@ -4602,11 +4613,16 @@
   project: null
   status: TEI, published
   licenceNotes: Permission granted by Martina Venuti (MQDQ team), CC0 1.0 possible
+  acknowledgements: Thanks to Martina Venuti from MQDQ Galaxy for authorising this digitisation.
   source:
     title: MQDQ Galaxy
     editor: Tiziana Brolli
     url: https://www.poetiditalia.it/texts/MUSSATO|ecer|001
     type: HTML
+    availability:
+      licence: CC BY-SA 4.0
+      licenceUrl: https://creativecommons.org/licenses/by-sa/4.0/
+      note: "The editions published under the research project <emph>Musisque Deoque: A digital archive of Latin poetry, from its origins to the Italian Renaissance</emph> are distributed under the Creative Commons Attribution-ShareAlike 4.0 Unported License."
     source:
       title: "Albertino Mussato: Ecerinis. In: Ecerinide: Tragedia. A cura di Luigi Padrin,
         con uno studio di Giosue Carducci. Bologna: Ditta Nicola Zanichell 1900. pp. 23-66."
@@ -4616,44 +4632,47 @@
   _includeDocx: false
 - id: neolat000114
   name: narssius-gustavus-saucius
-  title: Gustavus saucius tragoedia
+  title: Gustavus saucius
+  subtitle: Tragoedia
   qid: null
   authors:
     - forename: Joannes
       surname: Narssius
       qid: Q6216874
       gnd: "121254305"
-  yearPrinted: INFORMATION NEEDED
+  yearPrinted: "1628"
   yearWritten: null
   premiered: null
-  form: mixed # INFORMATION NEEDED
+  form: verse
   genre: tragedy
   genreQid: Q80930
-  region: INFORMATION NEEDED
-  regionQid: null
+  region: Kingdom of Sweden
+  regionQid: Q34
   project: TransLatin
   status: DOCX, TEI (basic)
-  licenceNotes: null
+  licenceNotes: Public domain, permission granted by TransLatin chief, CC0 1.0 possible
   source:
     title: TransLatin
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Narssius-Gustavus.docx
     type: DOCX
+    note: Commit f41e8a65dbaaf94d6248df6acdcc94edd708598e
+    availability:
+      status: free
     source:
-      title: J. Bolte (ed.), Coligny, Gustav Adolf, Wallenstein. Die zeitgenössische
-        lateinische Dramen von Rhodius, Narssius, Vernulaeus Leipzig 1933.
-        Bibliothek des literarischen Vereins in Stuttgart Sitz Tübingen.
-        Publikation 280
-      editor: J. Bolte
+      title: "Bolte, Johannes (ed.): Coligny, Gustav Adolf, Wallenstein. Die zeitgenössische
+        lateinische Dramen von Rhodius, Narssius, Vernulaeus. Leipzig: Hiersemann 1933 
+        (Bibliothek des literarischen Vereins in Stuttgart 280)."
+      editor: Johannes Bolte
       year: "1933"
       type: critical edition
-  complete: false
-  _includeInOverview: false
-  _includeDocx: false
+  complete: true
+  _includeInOverview: true
+  _includeDocx: true
 - id: neolat000115
   name: papaeus-samarites
   title: Samarites
-  subtitle: comoedia de Samaritano Euangelico
+  subtitle: Comoedia de Samaritano Evangelico
   qid: null
   authors:
     - forename: Petrus
@@ -4676,12 +4695,21 @@
     editor: Jan Bloemendal
     url: https://gitlab.huc.knaw.nl/eDITem/translatin-dramas/-/blob/main/datasource/transcriptions/docx/Papaeus-Samarites.docx
     type: DOCX
+    note: Commit 2d6539882656911527ebb75a7f2cc9dded5209bd
+    availability:
+      status: free
     source:
-      title: "Petri Papei Samarites comoedia de Samaritano Euangelico. Antwerpen:
-        [Guilhelmus Montanus] 1539."
-      year: "1539"
+      title: Google Books
       url: https://books.google.com/books?id=sFtYAAAAcAAJ
-      type: print
+      type: PDF
+      availability:
+        status: free
+        note: In the public domain.
+      source:
+        title: "Papeus, Petrus: Samarites Comoedia de Samaritano Evangelico. Antwerp:
+          [Guilhelmus Montanus] 1539."
+        year: "1539"      
+        type: print
   complete: true
   _includeInOverview: true
   _includeDocx: true
