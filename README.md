@@ -23,7 +23,7 @@ encoder(s): Nicholas De Sutter
 text selection: see below  
 number of texts: ca. 20  
 status: work in progress  
-website: work in progress  
+website: [From Stage to Page](https://research.kuleuven.be/portal/en/project/3H240155)  
 
 ### Jesuit Drama Corpus
 editor(s): Alexander Winkler  
